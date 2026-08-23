@@ -1,34 +1,78 @@
-[![MasterHead](https://cdn.buttercms.com/lxiOt7fvQUu4Fuq9X0Bq)](https://rishavchanda.io)
-<h1 align="center">Hi 👋, I'm Sajal Kanwal</h1>
-<h3 align="center">Full-Stack Development | Machine Learning</h3>
+<h1 align="center">Sajal Kanwal</h1>
+<p align="center"><i>AI/ML &amp; Data Engineering · Final-year B.Tech CSE, Lovely Professional University</i></p>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=sajal-kanwal&label=Profile%20views&color=0e75b6&style=flat" alt="sajal-kanwal" /> </p>
-<img align="right" alt="Coding" width="400" src="https://camo.githubusercontent.com/4d9f5ecceb711eec6e2018f38a5677dc657c9738d4a65ba3b928c41c0a45b439/68747470733a2f2f6d69726f2e6d656469756d2e636f6d2f6d61782f313336302f302a37513379765349765f7430696f4a2d5a2e676966">
-- 🔭 I'm currently working on **Full Stack AI Email SaaS**
+<p align="center">
+  <a href="mailto:sajal.kanwal02@gmail.com">Email</a> ·
+  <a href="https://sajal-kanwal.vercel.app/">Portfolio</a> ·
+  <a href="https://medium.com/@sajaldrag">Writing</a> ·
+  <a href="https://raw.githubusercontent.com/Sajal-kanwal/resume/main/Sajal_Kanwal_CV.pdf">Resume</a>
+</p>
 
-- 🌱 I'm currently learning **Optimizing vector search, chunking strategies, and prompt-routing to improve LLM accuracy on real codebases.**
+---
 
-- 👯 I'm looking to collaborate on **I’m looking to collaborate on AI-powered developer tools, Retrieval-Augmented Generation systems, and production-grade full-stack platforms that solve real engineering problems.**
+I build systems at the intersection of data engineering and applied ML — RAG pipelines, transformers trained from scratch, ELT pipelines, and financial infrastructure. CGPA 8.68, Dean's List, top 5% of cohort. I also run a Common Service Centre (Lok Mitra Kendra) in Himachal Pradesh, delivering digital governance services at the community level.
 
-- 🤝 I'm looking for help with **Cloud deployment, CI/CD automation, and cost-efficient infrastructure design.**
+**Right now:**
+- Building **ChronoMind** — a unified data engineering + ML forecasting + anomaly-detection platform with LLM-generated root-cause explanations
+- Building **Loom** — an institutional SEC filing research copilot with hybrid RAG and a fail-closed grounding validator
+- Open to SDE, Data Engineering, and AI/ML internship roles
 
-- 💬 Ask me about **Architecting full-stack AI SaaS platforms (auth, multi-tenancy, credits, analytics)**
+## Featured projects
 
-- 📫 How to reach me **📫 Reach me at: sajal.kanwal02@gmail.com**
+**[Monocle](https://github.com/Sajal-kanwal/monocle)** — AI-powered GitHub repository intelligence platform. Semantically indexes repos and lets you chat with a codebase through a custom "Zero-Waste RAG" pipeline that embeds AST-level code chunks directly instead of running LLM summarization on every file during ingestion.
+`Next.js 16` `TypeScript` `tRPC` `Postgres/pgvector` `BullMQ` `Gemini`
 
-- ⚡ Fun fact **I measure progress by how much real complexity I removed from a system**
+**[Flux](https://github.com/Sajal-kanwal/flux)** — Multi-task Transformer for crypto limit-order-book mid-price prediction, built from scratch and trained on 100,000+ live order book snapshots. F1 improved 20% over a CNN baseline across a 9-experiment ablation study; INT8 quantization cut inference latency 85% (18.5ms → 2.8ms).
+`PyTorch` `FastAPI` `Binance WebSocket` `TorchScript`
 
-- 👨‍💻 All of my projects are available at **[https://sajal-kanwal.vercel.app/](https://sajal-kanwal.vercel.app/)**
+**[LedgerCore](https://github.com/Sajal-kanwal/Solidius)** — Double-entry financial ledger engine with idempotency-key middleware, HMAC webhook verification, and nightly reconciliation.
+`NestJS` `TypeScript` `PostgreSQL` `Prisma`
 
-- 📝 I regularly write articles on **[https://medium.com/@sajaldrag](https://medium.com/@sajaldrag)**
+**[Loom](https://github.com/Sajal-kanwal/loom)** — Institutional SEC 10-K/10-Q research copilot for equity analysts. Hybrid dense + sparse retrieval fused with Reciprocal Rank Fusion, a typed multi-step Pydantic AI agent, and a two-tier grounding validator so every claim traces back to a retrieved passage.
+`FastAPI` `React` `pgvector` `OpenAI` `Pydantic AI`
 
-[![Resume](https://img.shields.io/badge/Resume-Download-blue)](https://raw.githubusercontent.com/Sajal-kanwal/resume/main/Sajal_Kanwal_CV.pdf)
+## Data engineering
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://www.framer.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/framer/framer-icon.svg" alt="framer" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://graphql.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
+| Project | What it does | Stack |
+|---|---|---|
+| Airbnb ELT Pipeline | Medallion-architecture ELT — 11 dbt models, 4 custom macros, SCD Type 2, incremental materialization | Snowflake · dbt · AWS S3 |
+| SQL Data Warehouse & BI | Star schema with SCD Type 2 via `LEAD()`, 13 analytical scripts | SQL Server · T-SQL |
+| Vendor Performance Analysis | Statistical analysis across 15.6M+ records, validated with pytest | Python · pandas |
+| Shanghai Metro Mobility | Statistical analysis of passenger mobility over 3.6M+ records | Python · SciPy |
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=sajal-kanwal&show_icons=true&locale=en&layout=compact" alt="sajal-kanwal" /></p>
+## Also built
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=sajal-kanwal&show_icons=true&locale=en" alt="sajal-kanwal" /></p>
+**[Côte Royale](https://coteroyalecourse.netlify.app/)** — Luxury e-commerce frontend with scroll-driven GSAP animations and a Prismic-powered content architecture.
+`Next.js 15` `Prismic CMS` `GSAP` `Tailwind CSS`
 
+## Stack
 
+**Languages** Python · TypeScript · SQL · Java
+**ML / DL** PyTorch · scikit-learn · pandas · NumPy
+**Data engineering** dbt · Snowflake · Postgres/pgvector · AWS S3
+**Backend** FastAPI · NestJS · Node.js · tRPC
+**Frontend** Next.js · React · Tailwind CSS
+**Cloud & tools** AWS (Lambda, DynamoDB, Rekognition) · Docker · Git
+
+## Certifications
+
+- Oracle Cloud Infrastructure — Developer Professional
+- Oracle Cloud Infrastructure — Generative AI Professional
+- Oracle Cloud Infrastructure — AI Foundations Associate
+- Oracle Agentic AI Certified Foundations Associate
+
+## Recognition
+
+- **Co-Inventor & Lead Architect**, patent application (ICAPM) for an intelligent context-fusion architecture — top patent application in cohort
+- **Semi-Finalist**, GeeksforGeeks Hack the Future (2025) — RAG knowledge assistant, 92% factual accuracy over a 10K+ document corpus
+- **Top 10**, AWS College Hackathon (2025) — facial recognition attendance system, 99.2% accuracy, sub-3s real-time processing
+
+---
+
+<p align="center">
+  <img src="https://github-readme-stats.shion.dev/api?username=Sajal-kanwal&theme=calm_pink&hide_border=false&include_all_commits=false&count_private=false" height="165" alt="GitHub stats" />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Sajal-kanwal&theme=calm_pink&hide_border=false&layout=compact" height="165" alt="Top languages" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Sajal-kanwal&theme=calm_pink&hide_border=false" alt="GitHub streak" />
+</p>
