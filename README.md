@@ -1,139 +1,111 @@
+<h1 align="center">Sajal Kanwal</h1>
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5C2A2A,100:2E1414&height=180&section=header&text=Sajal%20Kanwal&fontSize=42&fontColor=ffffff&fontAlignY=40&desc=AI%2FML%20and%20Data%20Engineering&descAlignY=62&descSize=18&animation=fadeIn" alt="Sajal Kanwal — AI/ML and Data Engineering" width="100%"/>
+  <strong>Software Engineering · Systems Integration · Applied Machine Learning</strong>
 </p>
 
 <p align="center">
-  <a href="mailto:sajal.kanwal02@gmail.com"><img src="https://img.shields.io/badge/Email-2C3E50?style=flat-square&logo=gmail&logoColor=white" /></a>
-  <a href="https://sajal-kanwal.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-2C3E50?style=flat-square&logo=vercel&logoColor=white" /></a>
-  <a href="https://docs.google.com/viewer?url=https://raw.githubusercontent.com/Sajal-kanwal/resume/main/Sajal.pdf&embedded=true"><img src="https://img.shields.io/badge/Resume-2C3E50?style=flat-square&logo=readdotcv&logoColor=white" /></a>
+  I build the path from data and models to APIs, background workers, and usable applications.
+</p>
+
+<p align="center">
+  <a href="https://sajal-kanwal.vercel.app/">Portfolio</a> &nbsp; / &nbsp;
+  <a href="https://www.linkedin.com/in/sajal-kanwal/">LinkedIn</a> &nbsp; / &nbsp;
+  <a href="mailto:sajal.kanwal02@gmail.com">Email</a> &nbsp; / &nbsp;
+  <a href="https://github.com/Sajal-kanwal/resume/blob/main/SajalML.pdf">Resume</a>
 </p>
 
 ---
 
-I build systems at the intersection of data engineering and applied ML — RAG pipelines, transformers trained from scratch, ELT pipelines, and financial infrastructure. CGPA 8.68, Dean's List, top 5% of cohort. I also run a Common Service Centre (Lok Mitra Kendra) in Himachal Pradesh, delivering digital governance services at the community level.
+I'm a **B.Tech CSE student at Lovely Professional University**, specializing in Data Science & Machine Learning, graduating in **2027**. My work spans Python, TypeScript, SQL, and the engineering needed to connect them: data preparation, model evaluation, database design, asynchronous processing, and application interfaces.
 
-**Right now:**
-- Building **ChronoMind** — a unified data engineering + ML forecasting + anomaly-detection platform with LLM-generated root-cause explanations
-- Building **Loom** — an institutional SEC filing research copilot with hybrid RAG and a fail-closed grounding validator
-- Open to SDE, Data Engineering, and AI/ML internship roles
+I enjoy working through the questions behind a feature: **What happens when a job fails? How do we handle a repeated request? What evidence supports a model's prediction?**
 
-## Featured projects
+**Open to internships and graduate opportunities in software development, systems engineering, and ML engineering.** Based in India.
 
-**[Monocle](https://github.com/Sajal-kanwal/monocle)** — AI-powered GitHub repository intelligence platform. Semantically indexes repos and lets you chat with a codebase through a custom "Zero-Waste RAG" pipeline that embeds AST-level code chunks directly instead of running LLM summarization on every file during ingestion.
-<br/>
-![Next.js 16](https://img.shields.io/badge/Next.js_16-2C3E50?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-2C3E50?style=flat-square) ![tRPC](https://img.shields.io/badge/tRPC-2C3E50?style=flat-square) ![Postgres/pgvector](https://img.shields.io/badge/Postgres_pgvector-2C3E50?style=flat-square) ![BullMQ](https://img.shields.io/badge/BullMQ-2C3E50?style=flat-square) ![Gemini](https://img.shields.io/badge/Gemini-2C3E50?style=flat-square)
+### Explore my work
 
-**[Flux](https://github.com/Sajal-kanwal/flux)** — Multi-task Transformer for crypto limit-order-book mid-price prediction, built from scratch and trained on 100,000+ live order book snapshots. F1 improved 20% over a CNN baseline across a 9-experiment ablation study; INT8 quantization cut inference latency 85% (18.5ms → 2.8ms).
-<br/>
-![PyTorch](https://img.shields.io/badge/PyTorch-2C3E50?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-2C3E50?style=flat-square) ![Binance WebSocket](https://img.shields.io/badge/Binance_WebSocket-2C3E50?style=flat-square) ![TorchScript](https://img.shields.io/badge/TorchScript-2C3E50?style=flat-square)
+| Area | Start here |
+| :--- | :--- |
+| **Systems & backend engineering** | [LedgerCore](https://github.com/Sajal-kanwal/Solidius) — ledger correctness and workers · [Monocle](https://github.com/Sajal-kanwal/monocle) — queues and service integration |
+| **Hands-on machine learning** | [Flux](https://github.com/Sajal-kanwal/flux) — model architecture and evaluation · [DigitLens](https://github.com/Sajal-kanwal/digit-lens) — CNN operations in NumPy |
+| **Software & data applications** | [Nexus](https://github.com/Sajal-kanwal/nexus) — analytics, APIs, and decision support · [RecoveryOS](https://github.com/Sajal-kanwal/recovery-os) — ML with explicit execution policies |
 
-**[LedgerCore](https://github.com/Sajal-kanwal/Solidius)** — Double-entry financial ledger engine with idempotency-key middleware, HMAC webhook verification, and nightly reconciliation.
-<br/>
-![NestJS](https://img.shields.io/badge/NestJS-2C3E50?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-2C3E50?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-2C3E50?style=flat-square) ![Prisma](https://img.shields.io/badge/Prisma-2C3E50?style=flat-square)
+## Selected projects
 
-**[Loom](https://github.com/Sajal-kanwal/loom)** — Institutional SEC 10-K/10-Q research copilot for equity analysts. Hybrid dense + sparse retrieval fused with Reciprocal Rank Fusion, a typed multi-step Pydantic AI agent, and a two-tier grounding validator so every claim traces back to a retrieved passage.
-<br/>
-![FastAPI](https://img.shields.io/badge/FastAPI-2C3E50?style=flat-square) ![React](https://img.shields.io/badge/React-2C3E50?style=flat-square) ![pgvector](https://img.shields.io/badge/pgvector-2C3E50?style=flat-square) ![OpenAI](https://img.shields.io/badge/OpenAI-2C3E50?style=flat-square) ![Pydantic AI](https://img.shields.io/badge/Pydantic_AI-2C3E50?style=flat-square)
+### [Monocle](https://github.com/Sajal-kanwal/monocle) · Codebase search & Q&A
 
-## Data engineering
+Connect a GitHub repository, search its source code, and ask questions with file references.
 
-| Project | What it does | Stack |
-|---|---|---|
-| Airbnb ELT Pipeline | Medallion-architecture ELT — 11 dbt models, 4 custom macros, SCD Type 2, incremental materialization | Snowflake · dbt · AWS S3 |
-| SQL Data Warehouse & BI | Star schema with SCD Type 2 via `LEAD()`, 13 analytical scripts | SQL Server · T-SQL |
-| Vendor Performance Analysis | Statistical analysis across 15.6M+ records, validated with pytest | Python · pandas |
-| Shanghai Metro Mobility | Statistical analysis of passenger mobility over 3.6M+ records | Python · SciPy |
+- Direct source-code embeddings in PostgreSQL/pgvector, with repository context assembled for streamed Gemini responses.
+- BullMQ/Redis ingestion workers with deterministic indexing job IDs, retry backoff, and progress tracking; typed APIs with tRPC and Clerk authentication.
 
-## Also built
+**TypeScript · Next.js · PostgreSQL · Redis · BullMQ · Gemini**  
+[Ingestion code](https://github.com/Sajal-kanwal/monocle/blob/main/src/lib/github-loader.ts) · [Queue & worker implementation](https://github.com/Sajal-kanwal/monocle/blob/main/src/lib/queue.ts)
 
-**[Côte Royale](https://coteroyalecourse.netlify.app/)** — Luxury e-commerce frontend with scroll-driven GSAP animations and a Prismic-powered content architecture.
-<br/>
-![Next.js 15](https://img.shields.io/badge/Next.js_15-2C3E50?style=flat-square) ![Prismic CMS](https://img.shields.io/badge/Prismic_CMS-2C3E50?style=flat-square) ![GSAP](https://img.shields.io/badge/GSAP-2C3E50?style=flat-square) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-2C3E50?style=flat-square)
+### [Nexus](https://github.com/Sajal-kanwal/nexus) · Supply-chain decision support
 
-## Stack
+An integrated prototype for exploring inventory, demand forecasts, and replenishment scenarios.
 
-**Languages**
-<br/>
-![Python](https://img.shields.io/badge/Python-2C3E50?style=flat&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-2C3E50?style=flat&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-2C3E50?style=flat&logo=postgresql&logoColor=white)
-![Java](https://img.shields.io/badge/Java-2C3E50?style=flat&logo=openjdk&logoColor=white)
+- Connects Python batch analytics, a PostgreSQL dimensional model, NestJS APIs, and a React dashboard.
+- Implements a what-if simulator for safety stock, reorder points, supplier minimum order quantities, and changing service-level targets.
 
-**ML / DL**
-<br/>
-![PyTorch](https://img.shields.io/badge/PyTorch-2C3E50?style=flat&logo=pytorch&logoColor=white)
-![TorchScript](https://img.shields.io/badge/TorchScript-2C3E50?style=flat&logo=pytorch&logoColor=white)
-![scikit--learn](https://img.shields.io/badge/scikit--learn-2C3E50?style=flat&logo=scikitlearn&logoColor=white)
-![LightGBM](https://img.shields.io/badge/LightGBM-2C3E50?style=flat&logo=lightgbm&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-2C3E50?style=flat&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-2C3E50?style=flat&logo=numpy&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-2C3E50?style=flat&logo=scipy&logoColor=white)
+**Python · NestJS · React · PostgreSQL · Prisma · Docker**  
+[Replenishment service](https://github.com/Sajal-kanwal/nexus/blob/main/backend/src/replenishment/replenishment.service.ts) · [Service tests](https://github.com/Sajal-kanwal/nexus/blob/main/backend/src/replenishment/replenishment.service.spec.ts)  
+<sub>Uses transformed public data with synthetic augmentation.</sub>
 
-**AI / LLM infra**
-<br/>
-![OpenAI](https://img.shields.io/badge/OpenAI-0D1B2A?style=flat&logo=openai&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-0D1B2A?style=flat&logo=googlegemini&logoColor=white)
-![Pydantic](https://img.shields.io/badge/Pydantic_AI-0D1B2A?style=flat&logo=pydantic&logoColor=white)
-![pgvector](https://img.shields.io/badge/pgvector-0D1B2A?style=flat&logo=postgresql&logoColor=white)
+### [Flux](https://github.com/Sajal-kanwal/flux) · Deep learning for limit-order-book data
 
-**Data engineering**
-<br/>
-![dbt](https://img.shields.io/badge/dbt-2C3E50?style=flat&logo=dbt&logoColor=white)
-![Snowflake](https://img.shields.io/badge/Snowflake-2C3E50?style=flat&logo=snowflake&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-2C3E50?style=flat&logo=postgresql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-2C3E50?style=flat&logo=microsoftsqlserver&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-2C3E50?style=flat&logo=sqlite&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Kafka-2C3E50?style=flat&logo=apachekafka&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-2C3E50?style=flat&logo=redis&logoColor=white)
-![AWS S3](https://img.shields.io/badge/AWS_S3-2C3E50?style=flat&logo=amazons3&logoColor=white)
+A custom PyTorch model for joint price-direction classification and return regression.
 
-**Backend**
-<br/>
-![FastAPI](https://img.shields.io/badge/FastAPI-2C3E50?style=flat&logo=fastapi&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-2C3E50?style=flat&logo=nestjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-2C3E50?style=flat&logo=nodedotjs&logoColor=white)
-![tRPC](https://img.shields.io/badge/tRPC-2C3E50?style=flat&logo=trpc&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2C3E50?style=flat&logo=prisma&logoColor=white)
-![BullMQ](https://img.shields.io/badge/BullMQ-2C3E50?style=flat&logo=redis&logoColor=white)
+- Combines variable selection, LSTM encoding, multi-head attention, and gated residual layers; includes DeepLOB baselines and a configurable ablation runner.
+- Covers feature engineering, temporal dataset splits, macro-F1/MCC evaluation, dynamic INT8 inference, and a FastAPI serving layer.
 
-**Frontend**
-<br/>
-![Next.js](https://img.shields.io/badge/Next.js-2C3E50?style=flat&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-2C3E50?style=flat&logo=react&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-2C3E50?style=flat&logo=tailwindcss&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP-2C3E50?style=flat&logo=greensock&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-2C3E50?style=flat&logo=streamlit&logoColor=white)
+**Python · PyTorch · NumPy · scikit-learn · FastAPI · TensorBoard**  
+[Model implementation](https://github.com/Sajal-kanwal/flux/blob/main/src/models/lob_transformer.py) · [Experiments](https://github.com/Sajal-kanwal/flux/blob/main/scripts/run_ablation.py) · [Recorded results](https://github.com/Sajal-kanwal/flux/blob/main/results/power_train_results.json)  
+<sub>The checked-in training results use synthetic data.</sub>
 
-**Cloud & tools**
-<br/>
-![AWS](https://img.shields.io/badge/AWS-2C3E50?style=flat&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2C3E50?style=flat&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-2C3E50?style=flat&logo=git&logoColor=white)
-![pytest](https://img.shields.io/badge/pytest-2C3E50?style=flat&logo=pytest&logoColor=white)
+### [LedgerCore](https://github.com/Sajal-kanwal/Solidius) · Financial ledger & wallet backend
 
-## Certifications
+A backend project focused on transaction integrity and recoverable processing.
 
-- Oracle Cloud Infrastructure — Developer Professional
-- Oracle Cloud Infrastructure — Generative AI Professional
-- Oracle Cloud Infrastructure — AI Foundations Associate
-- Oracle Agentic AI Certified Foundations Associate
+- Implements balanced double-entry postings, integer monetary amounts, ordered account locking, and request-fingerprint checks for idempotency keys.
+- Includes an outbox worker, scheduled reconciliation checks, and tests for posting invariants and API workflows.
 
-## Recognition
+**TypeScript · NestJS · PostgreSQL · Prisma · Jest**  
+[Posting engine](https://github.com/Sajal-kanwal/Solidius/blob/main/src/modules/ledger/services/posting.service.ts) · [Reconciliation worker](https://github.com/Sajal-kanwal/Solidius/blob/main/src/workers/reconciliation.worker.ts) · [Tests](https://github.com/Sajal-kanwal/Solidius/tree/main/test)
 
-- **Co-Inventor & Lead Architect**, patent application (ICAPM) for an intelligent context-fusion architecture — top patent application in cohort
-- **Semi-Finalist**, GeeksforGeeks Hack the Future (2025) — RAG knowledge assistant, 92% factual accuracy over a 10K+ document corpus
-- **Top 10**, AWS College Hackathon (2025) — facial recognition attendance system, 99.2% accuracy, sub-3s real-time processing
+## More engineering work
+
+| Project | Implementation focus |
+| :--- | :--- |
+| **[RecoveryOS](https://github.com/Sajal-kanwal/recovery-os)** | Payment-recovery prototype: calibrated XGBoost, expected-value action selection, deterministic policies, webhook handling, and failure-path tests. Synthetic-data evaluation and Razorpay test-mode integration. |
+| **[Loom](https://github.com/Sajal-kanwal/loom)** | SEC-filing research: dense + keyword retrieval with reciprocal rank fusion, typed agent tools, citation validation, and tests for unsupported claims and judge failures. |
+| **[DigitLens](https://github.com/Sajal-kanwal/digit-lens)** | Implements convolution, pooling, and a CNN forward pass in NumPy, then compares outputs with a Keras-trained model. A focused study of what happens inside the network. |
+| **[Vendor Performance Analysis](https://github.com/Sajal-kanwal/Vendor-Performance-Analysis)** | Python/MySQL batch ingestion, CTE-based vendor analytics, data-quality checks, feature engineering, and pytest coverage. |
+| **[Airbnb ELT](https://github.com/Sajal-kanwal/airbnb-snowflake-dbt)** | Snowflake/dbt transformations across bronze, silver, and gold layers, with incremental models and snapshot configuration. |
+| **[SQL Data Warehouse](https://github.com/Sajal-kanwal/sql-data-warehouse-analytics-project)** | CRM/ERP ingestion, T-SQL cleansing procedures, dimensional views, and customer/product analytical queries. |
+
+## Tools I use
+
+| Work | Tools |
+| :--- | :--- |
+| **Programming** | Python, TypeScript, JavaScript, SQL |
+| **Backend & integration** | FastAPI, NestJS, Node.js, REST, tRPC, Redis, BullMQ |
+| **ML & evaluation** | PyTorch, scikit-learn, XGBoost, Keras, pandas, NumPy, statsmodels |
+| **Data & retrieval** | PostgreSQL, MySQL, SQL Server, pgvector, Prisma, SQLAlchemy, dbt, Snowflake |
+| **Interfaces & development** | React, Next.js, Docker, Linux/Bash, Git, pytest, Jest |
+
+<details>
+<summary><strong>Education, certifications & community</strong></summary>
+
+- **B.Tech CSE (Data Science & ML)** — Lovely Professional University, 2023–2027 · CGPA **8.7/10**.
+- **Oracle certifications:** Agentic AI Certified Foundations Associate; OCI 2025 Generative AI Professional; OCI 2025 AI Foundations Associate.
+</details>
 
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=Sajal-kanwal&theme=calm_pink&hide_border=false&include_all_commits=false&count_private=false" height="165" alt="GitHub stats" />
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Sajal-kanwal&theme=calm_pink&hide_border=false&layout=compact" height="165" alt="Top languages" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Sajal-kanwal&theme=calm_pink&hide_border=false" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F7CAD0,100:C9184A&height=100&section=footer" width="100%"/>
+  Interested in the implementation? Start with a project above.<br>
+  For opportunities or collaboration: <a href="mailto:sajal.kanwal02@gmail.com">sajal.kanwal02@gmail.com</a>
 </p>
